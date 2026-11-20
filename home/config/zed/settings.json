@@ -1,144 +1,151 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "agent": {
-    "favorite_models": [],
-    "inline_assistant_model": {
-      "provider": "copilot_chat",
-      "model": "gpt-5.2-codex"
-    },
-    "model_parameters": []
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
   },
-  "terminal": {
-    "dock": "right"
+  "buffer_line_height": {
+    "custom": 1.6180000305175781
   },
-  "icon_theme": "Zed (Default)",
-  "autosave": "on_focus_change",
+  "cli_default_open_behavior": "new_window",
   "project_panel": {
-    "hide_hidden": false,
+    "folder_indicator": "icon",
+    "hide_hidden": true,
     "default_width": 240,
     "dock": "right",
     "entry_spacing": "comfortable", // Vertical spacing (comfortable, standard)
-    "file_icons": true,
-    "folder_icons": true,
-    // "indent_size": 15, // default 20
+    "file_icons": false,
+    "indent_size": 15, // default 20
     "scrollbar": {
-      "show": "never"
+      "show": "never",
     },
     "show_diagnostics": "errors",
     "indent_guides": {
-      "show": "always"
-    }
-  },
-  "restore_on_startup": "last_session",
-  "redact_private_values": false,
-  "telemetry": {
-    "diagnostics": false,
-    "metrics": false
-  },
-  "vim_mode": true,
-  // "ui_font_size": 16,
-  // "buffer_font_size": 15,
-  "theme": {
-    "mode": "light",
-    "light": "GitHub Light",
-    "dark": "Ayu Dark"
+      "show": "always",
+    },
   },
   "edit_predictions": {
     "provider": "copilot",
-    "copilot": {
-      "enable_next_edit_suggestions": false
-    },
-    "disabled_globs": [],
-    "mode": "eager"
+    "mode": "eager",
   },
-  // "agent": {
-  //   "default_model": {
-  //     "provider": "copilot_chat",
-  //     "model": "gpt-4.1"
-  //   },
-  //   "model_parameters": [],
-  //   "enable_feedback": false
-  // },
+  "disable_ai": false,
+    "terminal": {
+      "dock": "right",
+      "shell": {
+        "program": "fish"
+      }
+    },
+  "agent": {
+    "threads_sidebar": {
+      "auto_open": false
+    },
+    "expand_terminal_card": true,
+    "dock": "left",
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "claude-sonnet-4",
+    },
+    "model_parameters": [],
+    "enable_feedback": false,
+  },
+  "restore_on_startup": "launchpad",
+  "redact_private_values": true,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "vim_mode": true,
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "Ayu Dark",
+  },
+  "snippet_sort_order": "bottom",
+  "show_completions_on_input": true,
+  "show_completion_documentation": true,
+  "auto_signature_help": true,
 
-  // "show_completions_on_input": false,
-  // "show_completion_documentation": true,
-  // "auto_signature_help": true,
-  // "show_edit_predictions": true,
-
-  // // Whether to show the signature help after completion or a bracket pair inserted.
-  // // If `auto_signature_help` is enabled, this setting will be treated as enabled also.
-  // "show_signature_help_after_edits": true,
+  // Whether to show the signature help after completion or a bracket pair inserted.
+  // If `auto_signature_help` is enabled, this setting will be treated as enabled also.
+  "show_signature_help_after_edits": false,
 
   "title_bar": {
-    "show_branch_icon": false,
     "show_branch_name": true,
     "show_project_items": false,
     "show_onboarding_banner": false,
     "show_user_picture": false,
     "show_sign_in": false,
-    "show_menus": false
+    "show_menus": false,
   },
   "git": {
-    "blame": {
-      "show_avatar": false
-    },
     "inline_blame": {
       "enabled": true,
       "delay_ms": 0,
       "min_column": 0,
       "padding": 7,
-      "show_commit_summary": false
+      "show_commit_summary": true,
     },
-    "hunk_style": "staged_hollow"
+    "hunk_style": "staged_hollow",
   },
   "toolbar": {
     "breadcrumbs": true,
-    "quick_actions": false
+    "quick_actions": false,
   },
   "scrollbar": {
     "show": "auto",
     "cursors": true,
-    "git_diff": true,
-    "selected_symbol": false
+    "git_diff": false,
+    "selected_symbol": false,
   },
   "max_tabs": 10,
   "tab_bar": {
     "show": true,
     "show_nav_history_buttons": false,
-    "show_tab_bar_buttons": false
+    "show_tab_bar_buttons": false,
   },
   "tabs": {
     "git_status": false,
     "close_position": "right",
     "show_close_button": "hover",
     "file_icons": false,
-    "show_diagnostics": "all"
+    "show_diagnostics": "all",
   },
   "status_bar": {
     "active_language_button": false,
     "cursor_position_button": false,
-    "line_endings_button": false
+    "line_endings_button": false,
   },
   "global_lsp_settings": {
-    "button": true
+    "button": true,
   },
   "collaboration_panel": {
-    "button": false
-  },
-  "notification_panel": {
-    "button": false
+    "dock": "right",
+    "button": false,
   },
   "file_finder": {
     "file_icons": false,
-    "include_ignored": "smart"
+    "include_ignored": "smart",
   },
   "git_panel": {
-    "button": false
+    "dock": "right",
+    "button": false,
   },
   "debugger": {
     "dock": "bottom",
-    "button": true
+    "button": true,
   },
   "outline_panel": {
+    "dock": "right",
     "button": false
   },
   "auto_install_extensions": {
@@ -150,29 +157,23 @@
     "npm_path": "~/usr/mise/shims/npm"
   },
   "languages": {
+    "TSX": { "formatter": { "language_server": { "name": "biome" } } },
+    "TypeScript": { "formatter": { "language_server": { "name": "biome" } } },
+
     "JSONC": {
       "formatter": {
         "external": {
-          "command": "/home/fola/usr/pnpm/prettierd",
+          "command": "prettierd",
           "arguments": ["--stdin-filepath", "{buffer_path}"]
         }
       }
     },
-    "TypeScript": {
-      "formatter": {
-        "external": {
-          "command": "/home/fola/usr/pnpm/prettierd",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
-        }
-      }
+
+    "Python": {
+      "language_servers": [
+        "ty",
+        "!basedpyright",
+      ]
     },
-    "TSX": {
-      "formatter": {
-        "external": {
-          "command": "/home/fola/usr/pnpm/prettierd",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
-        }
-      }
-    }
   }
 }
