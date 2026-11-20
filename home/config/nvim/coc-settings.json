@@ -32,9 +32,6 @@
       ]
     }
   },
-  "java.jdt.ls.vmargs": "-javaagent:/home/fola/opt/repo/m2/org/projectlombok/lombok/1.18.20/lombok-1.18.20.jar",
-  "java.format.settings.url": "/home/fola/etc/coc/extensions/node_modules/google.java/eclipse-java-google-style.xml",
-  "java.format.settings.profile": "Google",
   "list.indicator": ">",
   "list.selectedSignText": " ",
   "list.alignColumns": true,
@@ -72,6 +69,6 @@
     "function": ""
   },
   "coc-actions.hideCursor": true,
-  "clangd.path": "/home/fl-w/etc/coc/extensions/coc-clangd-data/install/10.0.0/clangd_10.0.0/bin/clangd",
+  "clangd.path": "clangd",
   "tabnine.priority": 85
 }

@@ -100,21 +100,20 @@ ex ()
   fi
 }
 
- [[ -s /home/fola/.cache/yay/autojump-git/pkg/autojump-git/etc/profile.d/autojump.sh ]] && source /home/fola/.cache/yay/autojump-git/pkg/autojump-git/etc/profile.d/autojump.sh
 # source ~/.cache/wal/colors-tty.sh
 # (cat ~/.cache/wal/sequences &)
 
 # Setup fzf
 # ---------
-if [[ ! "$PATH" == */home/fola/.local/lib/fzf/bin* ]]; then
-  export PATH="${PATH:+${PATH}:}/home/fola/.local/lib/fzf/bin"
+if [[ ! "$PATH" == *"$HOME/.local/lib/fzf/bin"* ]]; then
+  export PATH="${PATH:+${PATH}:}$HOME/.local/lib/fzf/bin"
 fi
 
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
 
 # Auto-completion
 # ---------------
-[[ $- == *i* ]] && source "/home/fola/.local/lib/fzf/shell/completion.bash" 2> /dev/null
+[[ $- == *i* ]] && source "$HOME/.local/lib/fzf/shell/completion.bash" 2> /dev/null
 
 # Key bindings
 # ------------
