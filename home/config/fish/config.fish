@@ -98,3 +98,7 @@ has java
 
 has mise
   and mise activate fish | source
+
+# The next line updates PATH for the Google Cloud SDK.
+test -f $apps/google-cloud-sdk/path.fish.inc
+  and source $apps/google-cloud-sdk/path.fish.inc
