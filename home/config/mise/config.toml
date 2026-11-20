@@ -1,7 +1,9 @@
 [tools]
 gradle = "9"
-java = "21"
+java = "25"
 node = "latest"
 pnpm = "latest"
-python = "latest"
-rust = "latest"
+python = "3.13"
+uv = "latest"
+# rust = "latest"
+# cargo = "latest"
