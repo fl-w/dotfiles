@@ -102,3 +102,6 @@ set -gx CLOUDSDK_PYTHON_SITEPACKAGES 1
 function void
   $argv >/dev/null
 end
+set -gx OCI_CLI_CONFIG_FILE "$conf/oci/config"
+set -gx OCI_CLI_RC_FILE "$conf/oci/oci_cli_rc"
+set -gx OCI_CONFIG_FILE "$conf/oci/config"
