@@ -29,6 +29,8 @@ end
 move_sym "$HOME/.config" "$conf"
 move_sym "$HOME/.local/share" "$data"
 move_sym "$HOME/.cache" "$cache"
+move_sym "$HOME/.rustup" "$cache/rustup"
+move_sym "$HOME/.npm" "$cache/npm"
 move_sym "$HOME/.mozilla" "$apps/mozilla"
 move_sym "$HOME/.local" "$data/local"
 # move_sym "$HOME/Downloads" "$XDG_DOWNLOAD_DIR"
