@@ -83,7 +83,7 @@ set -gx KUBECONFIG "$conf/kube"
 set -gx KUBECACHEDIR "$cache/kube"
 set -gx MINIKUBE_HOME "$data/minikube"
 # Move java clutter
-set -gx _JAVA_OPTIONS "-Djava.util.prefs.userRoot=$conf/java"
+set -gx _SILENT_JAVA_OPTIONS "-Djava.util.prefs.userRoot=$conf/java"
 set -gx MAVEN_CONFIG "--global-settings $conf/maven/settings.xml"
 set -gx ANDROID_SDK_HOME "$data/android"
 set -gx ANDROID_PREFS_ROOT "$data/android"
