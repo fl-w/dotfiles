@@ -42,6 +42,7 @@ else
   Plug 'Shougo/neco-vim', { 'for': 'vim' }      | " Vim completion source
   Plug 'lervag/vimtex', { 'for': 'tex'}         | " LaTeX support
   Plug 'github/copilot.vim'                     | " Github CoPilot, AI auto complete
+  Plug 'ggml-org/llama.vim'                     | " Local AI auto complete (:AiSwap)
 
 
   "

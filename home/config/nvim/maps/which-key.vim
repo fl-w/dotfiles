@@ -30,6 +30,7 @@ let g:which_key_map[','] = [ '`.',                   'goto last change location'
 let g:which_key_map[';'] = [ ':Dashboard',           'start screen' ]
 let g:which_key_map['c'] = [ '<Plug>CommentaryLine', 'toggle comment' ]
 let g:which_key_map['='] = [ '<C-W>=',               'balance windows' ]
+let g:which_key_map['a'] = [ ':AiSwap',              'swap copilot / local ai' ]
 let g:which_key_map['Q'] = [ ':quit',                'close window' ]
 let g:which_key_map['q'] = [ ':WintabsClose',        'close buffer' ]
 let g:which_key_map['d'] = [ ':Drawer',              'toggle file drawer' ]

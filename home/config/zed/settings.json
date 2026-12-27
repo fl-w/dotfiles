@@ -35,6 +35,12 @@
   "edit_predictions": {
     "provider": "copilot",
     "mode": "eager",
+    "open_ai_compatible_api": {
+      "api_url": "http://127.0.0.1:8012/v1/completions",
+      "model": "qwen2.5-coder-1.5b",
+      "prompt_format": "qwen",
+      "max_output_tokens": 64,
+    },
   },
   "disable_ai": false,
     "terminal": {
