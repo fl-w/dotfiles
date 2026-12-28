@@ -31,7 +31,7 @@ function! utils#auto_mkdir(dir, force) abort
             \ printf('"%s" does not exist. Create? [y/N]', a:dir),
             \ '',
             \)
-      if empty(result)
+      if result !~? '^y'
         echohl WarningMsg | echo 'Canceled'
         return
       endif
