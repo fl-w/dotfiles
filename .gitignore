@@ -3,7 +3,8 @@
 ##
 
 # machine local files
-**/*{.,-}local
+*.local
+*-local
 
 # .project-root
 **/.project-root
@@ -30,4 +31,5 @@ home/config/kitty/themes/*.conf
 
 
 # ctags
-tags{,.*}
+tags
+tags.*
