@@ -1,8 +1,6 @@
 ; Git configuration (user): ~/etc/git/config 
 ; @fl-w
 
-[include]
-    path =  ~/opt/gitconfig.local
 [user]
     name  = fl-w
     email = 30976147+fl-w@users.noreply.github.com
@@ -97,3 +95,10 @@
 	gpgSign = true
 [gpg]
 	format = ssh
+[gpg "ssh"]
+	; first key in the agent, unless user.signingkey is set locally
+	defaultKeyCommand = ssh-add -L
+
+; keep last, so machine-local values win
+[include]
+	path = ~/opt/gitconfig.local
