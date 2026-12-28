@@ -270,6 +270,7 @@ profiles:
 
   4tlas:
     include:
+    - _base
     - i3
     - kitty
   rhea:
