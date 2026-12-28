@@ -46,7 +46,7 @@ else
   runtime plugins.vim
 
   runtime conf.d/kitty.vim
-  runtime conf.d/events.vim
+  runtime conf.d/autocmd.vim
   runtime conf.d/abbr.vim
   runtime conf.d/colorscheme.vim
   runtime conf.d/statusline.vim

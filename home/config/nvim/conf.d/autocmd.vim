@@ -1,10 +1,13 @@
 " Filetype specific settings
 "
-au! BufRead,BufNewFile *.asm setfiletype r
-au! filetype *commit*,markdown setlocal spell         | " Spell Check
-au! filetype *commit*,markdown setlocal textwidth=72  | " Looks good
-au! filetype make setlocal noexpandtab                | " In Makefiles DO NOT use spaces instead of tabs
-au! filetype r set tabstop=4 | retab
+augroup ft_basics
+  au!
+  au BufRead,BufNewFile *.asm setfiletype r
+  au filetype *commit*,markdown setlocal spell         | " Spell Check
+  au filetype *commit*,markdown setlocal textwidth=72  | " Looks good
+  au filetype make setlocal noexpandtab                | " In Makefiles DO NOT use spaces instead of tabs
+  au filetype r set tabstop=4 | retab
+augroup END
 
 augroup window_size
   au! VimResized * wincmd =
@@ -27,8 +30,8 @@ augroup vimrc
 
   au BufReadPost * if line('$') > 20 | set foldlevel=1 | endif      " fold large files
 
-  au WinLeave * if &cursorline | let w:cur = 1 | setl cul | endif
-  au WinEnter * if utils#boolexists('w:cur') | unlet w:cur | setl nocul | endif
+  au WinLeave * if &cursorline | let w:cur = 1 | setl nocul | endif
+  au WinEnter * if utils#boolexists('w:cur') | unlet w:cur | setl cul | endif
 augroup END
 
 " fun! s:on_focus_lost()
