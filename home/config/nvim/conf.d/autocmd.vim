@@ -9,6 +9,10 @@ augroup ft_basics
   au filetype r set tabstop=4 | retab
 augroup END
 
+augroup highlight_yank
+  au! TextYankPost * lua vim.hl.hl_op { higroup = 'HighlightedyankRegion', timeout = 1000 }
+augroup END
+
 augroup window_size
   au! VimResized * wincmd =
 augroup END
@@ -72,10 +76,9 @@ augroup END
 
 augroup ft_settings
   autocmd!
-  autocmd FileType rust colorscheme gruvbox | doautocmd ColorScheme gruvbox
-        \|  let b:AutoPairs = AutoPairsDefine({'\w\zs<': '>'}) " if press < after a word will generate the pair
-  autocmd FileType cmm setfiletype c
-        \| if exists(":CocDisable") | CocDisable | endif " custom options for my language
+  autocmd FileType rust ++nested colorscheme gruvbox
+  " custom options for my language: looks like c, but isn't, so no lsp
+  autocmd BufRead,BufNewFile *.cmm setlocal filetype=cmm syntax=c commentstring=//\ %s
 augroup END
 
 " vim: sw=2 sts=2 tw=0 fdm=marker

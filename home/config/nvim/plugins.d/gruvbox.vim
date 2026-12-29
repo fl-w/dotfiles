@@ -16,6 +16,6 @@ fun s:set_colors()
   endif
 
   hi! link LineNr EndOfBuffer
-  call utils#color#copy_hi_group("GruvboxRedSign", "CocErrorSign")
-  hi CocErrorSign guibg=bg ctermbg=NONE
+  call utils#color#copy_hi_group("GruvboxRedSign", "DiagnosticSignError")
+  hi DiagnosticSignError guibg=bg ctermbg=NONE
 endfu

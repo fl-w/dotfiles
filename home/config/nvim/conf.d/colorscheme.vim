@@ -33,18 +33,11 @@ fu! colorscheme#set() abort
   hi! def          Function cterm=bold    gui=bold
   hi! def         Statement cterm=bold    gui=bold
 
-  hi        SignifySignAdd               guibg=bg                  | " dont add bacground to git diff signs
-  hi     SignifySignChange               guibg=bg                  | " dont add bacground to git diff signs
-  hi     SignifySignRemove               guibg=bg                  | " dont add bacground to git diff signs
-  hi          GitGutterAdd               guibg=bg                  | " dont add bacground to git diff signs
-  hi       GitGutterChange               guibg=bg                  | " dont add bacground to git diff signs
-  hi       GitGutterRemove               guibg=bg                  | " dont add bacground to git diff signs
+  hi           GitSignsAdd guifg=#8ec07c guibg=NONE                | " dont add bacground to git diff signs
+  hi        GitSignsChange guifg=#83a598 guibg=NONE                | " dont add bacground to git diff signs
+  hi        GitSignsDelete guifg=#fb4934 guibg=NONE                | " dont add bacground to git diff signs
 
   if &background == 'light' | return | endif
-
-  call utils#color#copy_hi_group('DiffAdd', 'SignifySignAdd')
-  call utils#color#copy_hi_group('DiffChange', 'SignifySignChange')
-  call utils#color#copy_hi_group('DiffRemove', 'SignifySignRemove')
 
 
   hi                LineNr ctermbg=NONE  guibg=NONE                | " dont highlight line number
@@ -79,11 +72,16 @@ fu! colorscheme#set() abort
 
 endfu
 
+let s:loading = v:false
+
 augroup colorscheme_detect
   au!
   au BufRead,BufNewFile *.conf setf dosini                        | " syntax highlighting for .conf
   au BufRead,BufNewFile *.rasi setf css                           | " syntax highlighting for .rasi
-  au OptionSet          bg     call colorscheme#refresh()         | " refresh colorscheme on background change 
+  " refresh colorscheme on background change, unless a colorscheme is what changed it
+  au ColorSchemePre     *      let s:loading = v:true
+  au ColorScheme        *      let s:loading = v:false
+  au OptionSet background ++nested if !s:loading && v:option_old !=# v:option_new | call colorscheme#refresh() | endif
   au ColorScheme        *      call colorscheme#set()             | " set colors on color scheme change
   au BufEnter           *      syntax sync fromstart              | " accurate syntax highlighting
   au FileType           json   syntax match Comment +\/\/.\+$+    | " allow comments in json files

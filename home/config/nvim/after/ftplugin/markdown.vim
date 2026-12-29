@@ -14,8 +14,9 @@ let g:md_auto_compile_outdir = "~/.cache/"
 let g:loaded_ftmarkdown = 1
 
 function! CompileMarkdown()
-    silent execute ":Start! pandoc " . expand("%") . " -o " . g:md_auto_compile_outdir . expand("%:r") .
-        \ ".pdf --toc --toc-depth=3 --number-sections"
+  if !executable('pandoc') | return | endif
+  call jobstart(['pandoc', expand('%'), '-o', expand(g:md_auto_compile_outdir) . expand('%:t:r') . '.pdf',
+        \ '--toc', '--toc-depth=3', '--number-sections'])
 endfunction
 
 function! InsertMarkdownScreenShot()

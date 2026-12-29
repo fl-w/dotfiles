@@ -1,6 +1,8 @@
 " vim-wintabs configuration
 "
 
+if !exists(':WintabsNext') | finish | endif
+
 noremap <silent> <Left> :<C-u>WintabsPrevious<cr>
 noremap <silent> <Right> :<C-u>WintabsNext<cr>
 

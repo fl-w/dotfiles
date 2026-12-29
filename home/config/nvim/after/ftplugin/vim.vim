@@ -8,11 +8,6 @@ setl foldmethod=syntax
 setl formatoptions-=r       | " disable auto insert comment after <cr> in insert mode
 setl formatoptions-=o       | " disable auto insert comment after o or O
 
-" set only useful autopairs in vim fts
-if &runtimepath =~? 'auto-pairs'
-  let b:AutoPairs = {'(':')', '[':']', '{':'}', "'":"'", "`":"`", '<':'>'}
-endif
-
 if !exists('g:which_key_map')
   nnoremap <buffer> <silent> <leader>.. :source %<cr>
 endif

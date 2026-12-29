@@ -7,7 +7,7 @@ let mapleader = "\<Space>"
 nnoremap ; :
 
 " Write file as sudo with w!!
-cnoremap w!! w !sudo tee > /dev/null %
+cnoremap w!! SudaWrite
 
 " Move lines up(_) or down(-)
 noremap       - ddp
@@ -79,10 +79,8 @@ noremap  <c-h>   <c-w>h
 noremap  <c-j>   <c-w>j
 noremap  <c-k>   <c-w>k
 noremap  <c-l>   <c-w>l
-inoremap <c-h>   <c-w>h
-inoremap <c-j>   <c-w>j
-inoremap <c-k>   <c-w>k
-inoremap <c-l>   <c-w>l
+inoremap <c-h>   <esc><c-w>h
+inoremap <c-l>   <esc><c-w>l
 if exists(':tnoremap')
   tnoremap <c-h>   <c-\><c-n><c-w>h
   tnoremap <c-j>   <c-\><c-n><c-w>j
@@ -120,7 +118,7 @@ vnoremap p "_dP
 noremap <silent><leader>y "*y
 noremap <silent><leader>p "*p
 noremap <silent><leader>Y "+y
-noremap <silent><leader>P "+y
+noremap <silent><leader>P "+p
 
 " Map {jj/kk} -> {down/up} in insert mode
 inoremap <nowait> kk <esc>k
