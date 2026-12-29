@@ -162,7 +162,20 @@
     "path": "~/usr/mise/shims/node",
     "npm_path": "~/usr/mise/shims/npm"
   },
+  "lsp": {
+    "kotlin-language-server": {
+      "binary": {
+        "path": "~/usr/mise/shims/ktlsp"
+      }
+    },
+    "kotlin-lsp": {
+      "binary": {
+        "path": "~/etc/zed/kotlin-lsp-no-jumps.py"
+      }
+    }
+  },
   "languages": {
+    "Kotlin": { "language_servers": ["kotlin-language-server", "kotlin-lsp"] },
     "TSX": { "formatter": { "language_server": { "name": "biome" } } },
     "TypeScript": { "formatter": { "language_server": { "name": "biome" } } },
 

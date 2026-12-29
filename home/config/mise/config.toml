@@ -1,4 +1,5 @@
 [tools]
+"github:pepegar/ktlsp" = "0.1.0"
 gradle = "9"
 java = "25"
 node = "latest"
